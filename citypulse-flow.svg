@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="t"><title id="t">Compare water depths in two runs with identical rainfall and terrain but different drainage.</title>
+<rect width="1000" height="490" rx="24" fill="#081127"/>
+<g fill="none" stroke="#7490bc" stroke-width="3"><path d="M500 101V123H262V151M500 123H738V151M262 306V346H738V306M500 346V372"/></g>
+<path fill="#a2c1ea" d="M253 144h18l-9 12ZM729 144h18l-9 12ZM491 365h18l-9 12Z"/>
+<g font-family="Arial,sans-serif" text-anchor="middle"><rect x="95" y="16" width="810" height="86" rx="16" fill="#101e38" stroke="#65e6ff" stroke-width="1.6"/>
+<text x="500" y="48" fill="#65e6ff" font-size="19" font-weight="bold" letter-spacing="2">FIXED INPUTS</text>
+<text x="500" y="84" fill="#f2f7ff" font-size="26" font-weight="bold">Same rainfall, storm duration and terrain</text><rect x="45" y="158" width="434" height="148" rx="16" fill="#101e38" stroke="#65e6ff" stroke-width="1.6"/>
+<text x="262" y="190" fill="#65e6ff" font-size="19" font-weight="bold" letter-spacing="2">01  /  BASELINE</text>
+<text x="262" y="226" fill="#f2f7ff" font-size="26" font-weight="bold">Original drainage</text><text x="262" y="269" fill="#cddbf4" font-size="22">Model water depth by zone</text><rect x="521" y="158" width="434" height="148" rx="16" fill="#101e38" stroke="#bfa5ff" stroke-width="1.6"/>
+<text x="738" y="190" fill="#bfa5ff" font-size="19" font-weight="bold" letter-spacing="2">02  /  WITH IMPROVEMENTS</text>
+<text x="738" y="226" fill="#f2f7ff" font-size="26" font-weight="bold">Proposed drainage changes</text><text x="738" y="269" fill="#cddbf4" font-size="22">Run the model again</text><rect x="95" y="378" width="810" height="92" rx="16" fill="#101e38" stroke="#65e6ff" stroke-width="1.6"/>
+<text x="500" y="410" fill="#65e6ff" font-size="19" font-weight="bold" letter-spacing="2">COMPARE THE 3D MAPS</text>
+<text x="500" y="446" fill="#f2f7ff" font-size="26" font-weight="bold">Check water depth in the same zone at the same time</text></g></svg>
